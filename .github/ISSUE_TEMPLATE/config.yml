@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A site stopped working in yt-dlp too
+    url: https://github.com/yt-dlp/yt-dlp/issues
+    about: If the same link also fails with yt-dlp itself, the fix belongs in yt-dlp. DLForge can update yt-dlp for you.
+  - name: Report a security problem privately
+    url: https://github.com/daviblro/dl-forge-releases/security/advisories/new
+    about: Please do not report vulnerabilities in public issues.

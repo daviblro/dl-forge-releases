@@ -1,0 +1,77 @@
+name: Bug report
+description: Something in DLForge does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please first update to the [latest release](https://github.com/daviblro/dl-forge-releases/releases/latest) and [search the existing issues](https://github.com/daviblro/dl-forge-releases/issues?q=is%3Aissue).
+        If the same link also fails in yt-dlp itself (**Tools › Terminal** in DLForge), please report it to [yt-dlp](https://github.com/yt-dlp/yt-dlp/issues) instead.
+        Security problems: do not use this form, see [SECURITY.md](https://github.com/daviblro/dl-forge-releases/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: DLForge version
+      description: Shown in the status bar and in Settings › About.
+      placeholder: "0.13.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Part of the app
+      options:
+        - Downloads
+        - Metadata editor
+        - Library
+        - Lyrics
+        - Subscriptions
+        - Transfer
+        - Settings / profiles
+        - Updates / installation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Steps to make it happen again.
+      placeholder: |
+        1. Paste https://...
+        2. Turn on Audio only
+        3. Press Enter
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link (if public)
+      description: Leave empty for private or paid content.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: For a download, the **Log** button on the finished or failed download. Remove anything private (names, paths, cookies) before pasting.
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, settings you changed, whether it worked in an earlier version.

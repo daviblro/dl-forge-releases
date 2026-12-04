@@ -1,0 +1,46 @@
+DLForge Freeware License
+
+Copyright (c) 2026 daviblro. All rights reserved.
+
+DLForge ("the Software") is the Windows application published in the releases of
+https://github.com/daviblro/dl-forge-releases, including its installer, portable
+archive and update files.
+
+1. Permission. You may download, install and use the Software free of charge, for
+   personal or commercial purposes, on any number of computers.
+
+2. Sharing. You may copy and share the Software only unchanged and complete
+   (the original installer or archive, with this license), and only free of charge.
+   Please link to the releases page above rather than hosting copies, so people
+   receive updates and can verify the files against SHA256SUMS.txt.
+
+3. Restrictions. You may not:
+   a. sell, rent or license the Software, or include it in a paid product or service;
+   b. modify the Software, or distribute modified copies;
+   c. reverse engineer, decompile or disassemble the Software, except where the law
+      allows this despite this restriction;
+   d. remove or change any copyright notice, this license, or the name DLForge.
+
+4. Third-party components. The Software includes or downloads components made by
+   others (for example Electron and Chromium, and at first start yt-dlp and Deno).
+   Each is covered by its own license, which applies to that component instead of
+   this one. The Electron and Chromium license texts are installed with the
+   Software; yt-dlp and Deno are published under their own licenses by their projects.
+
+5. Your content. The Software is a tool. You are responsible for what you download
+   with it and for following the law and the terms of the sites you use.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+7. No liability. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER DEALINGS
+   IN THE SOFTWARE.
+
+8. Termination. These permissions end automatically if you break these terms.
+   You must then stop using and sharing the Software.
+
+The text and images in this repository (README and icon) may be quoted and linked to
+when writing about DLForge.
